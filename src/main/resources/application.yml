@@ -1,3 +1,4 @@
+
 spring:
   application:
     name: ecom-application
@@ -14,3 +15,21 @@ spring:
     show-sql: true
     hibernate:
       ddl-auto:create
+
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+
+  info:
+    env:
+      enabled: true
+
+info:
+  app:
+    name: MyEcomApp
+    description: App built by us
+    version: 1.0.0
+
